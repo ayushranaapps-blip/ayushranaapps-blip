@@ -19,10 +19,16 @@
 
 ### GitHub stats
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ayushranaapps-blip&theme=tokyonight" alt="profile details" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ayushranaapps-blip&theme=tokyonight" alt="stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ayushranaapps-blip&theme=tokyonight" alt="repos-per-language" />
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=ayushranaapps-blip&theme=tokyonight&hide_border=true" alt="streak" />
+</p>
+
+### Contribution snake
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ayushranaapps-blip/ayushranaapps-blip/output/snake.svg" width="100%" alt="snake" />
 </p>
 
 <p align="center">

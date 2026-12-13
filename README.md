@@ -1,0 +1,34 @@
+<p align="center">
+  <img src="./banner.svg" width="100%" alt="banner" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=500&lines=Learning+Python;Exploring+AI%2FML;Building+cool+things" alt="typing" />
+</p>
+
+### About me
+- 🌱 Learning **Python** and **AI/ML engineering**
+- 🤖 Building my own AI from scratch
+- 🚀 Working on **GELA**, an AI orchestration platform
+- 📫 ayushranaapps@gmail.com
+
+### Tech stack
+<p>
+  <img src="https://skillicons.dev/icons?i=python,git,github,vscode" alt="skills" />
+</p>
+
+### GitHub stats
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ayushranaapps-blip&theme=tokyonight" alt="profile details" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ayushranaapps-blip&theme=tokyonight&hide_border=true" alt="streak" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ayushranaapps-blip&color=blueviolet&style=flat" alt="profile views" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" alt="footer" />
+</p>

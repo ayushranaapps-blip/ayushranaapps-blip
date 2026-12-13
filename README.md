@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=500&lines=Learning+Python;Exploring+AI%2FML;Building+cool+things" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&color=22D3EE&size=22&pause=1000&center=true&vCenter=true&width=500&lines=Learning+Python;Exploring+AI%2FML;Building+cool+things" alt="typing" />
 </p>
 
 ### About me
@@ -26,9 +26,9 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ayushranaapps-blip&color=blueviolet&style=flat" alt="profile views" />
+  <img src="https://komarev.com/ghpvc/?username=ayushranaapps-blip&color=22d3ee&style=flat" alt="profile views" />
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" alt="footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050b16,100:22d3ee&height=100&section=footer" width="100%" alt="footer" />
 </p>
